@@ -1,0 +1,24 @@
+# Core dependencies for Stable Diffusion image generation
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Diffusers and related libraries
+diffusers>=0.21.0
+transformers>=4.30.0
+accelerate>=0.20.0
+
+# Image processing
+Pillow>=9.5.0
+scipy>=1.10.0
+
+# Model loading and safety
+safetensors>=0.3.0
+
+# Optional but recommended
+matplotlib>=3.7.0
+ipython>=8.12.0
+
+# For Jupyter notebooks
+notebook>=6.5.0
+ipywidgets>=8.0.0
